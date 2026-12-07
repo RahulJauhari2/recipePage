@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* =========================================
+     1. COLORS (रंग)
+     ========================================= */
+  --color-stone-100: hsl(30, 54%, 90%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-Stone-150: hsl(30, 18%, 87%);
+  --color-stone-600: hsl(30, 10%, 34%);
+  --color-stone-900: hsl(24, 5%, 18%);
+
+  --color-brown-800: hsl(14, 45%, 36%);
+
+  --color-rose-800: hsl(332, 51%, 32%);
+  --color-rose-50: hsl(330, 100%, 98%);
+
+  /* Semantic Aliases (आसान अर्थ वाले नाम) */
+  --bg-page: var(--color-grey-900);
+  --bg-card: var(--color-grey-800);
+  --bg-link: var(--color-grey-700);
+  --bg-link-hover: var(--color-green-accent);
+
+  --text-primary: var(--color-white);
+  --text-accent: var(--color-green-accent);
+  --text-link: var(--color-white);
+  --text-link-hover: var(--color-grey-900);
+
+  /* =========================================
+     2. TYPOGRAPHY (फ़ॉन्ट फ़ैमिली और साइज़)
+     ========================================= */
+  --font-sans:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+
+  /* Fluid / Responsive Type Scale */
+  --fs-heading: clamp(1.375rem, 1.25rem + 0.5vw, 1.5rem); /* ~22px to 24px */
+  --fs-body: 0.875rem; /* 14px */
+  --fs-small: 0.75rem; /* 12px */
+
+  --fw-regular: 400;
+  --fw-medium: 600;
+  --fw-bold: 700;
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+
+  /* =========================================
+     3. 4x SPACING SCALE (4px गुणक स्पेसिंग)
+     ========================================= */
+  --space-1: 0.25rem; /* 4px  (1x) */
+  --space-2: 0.5rem; /* 8px  (2x) */
+  --space-3: 0.75rem; /* 12px (3x) */
+  --space-4: 1rem; /* 16px (4x) */
+  --space-6: 1.5rem; /* 24px (6x) */
+  --space-8: 2rem; /* 32px (8x) */
+  --space-10: 2.5rem; /* 40px (10x) */
+
+  /* Component-specific Spacing */
+  --card-padding: var(--space-6); /* मोबाइल पर 24px */
+  --card-gap: var(--space-6); /* कार्ड के मुख्य हिस्सों के बीच 24px */
+  --links-gap: var(--space-4); /* सोशल बटन के बीच 16px */
+  --link-padding-y: var(--space-3);
+  --link-padding-x: var(--space-4);
+
+  /* =========================================
+     4. BORDERS & RADIUS (कोने और बॉर्डर)
+     ========================================= */
+  --radius-sm: var(--space-2); /* 8px  — सोशल लिंक बटन */
+  --radius-md: var(--space-3); /* 12px — प्रोफ़ाइल कार्ड */
+  --radius-full: 9999px; /* अवतार (गोल फ़ोटो) */
+}
+
+/* Tablet और Desktop पर कार्ड पैडिंग बढ़ाना */
+@media (min-width: 768px) {
+  :root {
+    --card-padding: var(--space-10); /* 40px */
+  }
+}
+body {
+    background-color: var(--color-rose-50);
+}
+main {
+    height: max(100% ,100vh);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+#food-card {
+    border: 1px solid black;
+    text-align: center;
+    background-color: var(--color-white);
+}
+#omelette-img {
+    margin: 0 auto;
+    height: 200px;
+    width: auto;
+    display: block;
+}
