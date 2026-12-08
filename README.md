@@ -11,7 +11,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Live Site URL: [Add live site URL here](#)
+- Live Site URL: [Add live site URL here](https://rahuljauhari2.github.io/recipePage/)
 
 ## My process
 
@@ -32,5 +32,5 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ## Author
 
-- Frontend Mentor - [@rahuljauhari](#)
+- Frontend Mentor - [@rahuljauhari](https://www.frontendmentor.io/profile/RahulJauhari2)
 - Coded by - Rahul Jauhari
