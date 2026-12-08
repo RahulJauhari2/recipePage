@@ -9,7 +9,7 @@
      ========================================= */
   --color-stone-100: hsl(30, 54%, 90%);
   --color-white: hsl(0, 0%, 100%);
-  --color-Stone-150: hsl(30, 18%, 87%);
+  --color-stone-150: hsl(30, 18%, 87%);
   --color-stone-600: hsl(30, 10%, 34%);
   --color-stone-900: hsl(24, 5%, 18%);
 
@@ -18,35 +18,16 @@
   --color-rose-800: hsl(332, 51%, 32%);
   --color-rose-50: hsl(330, 100%, 98%);
 
-  /* Semantic Aliases (आसान अर्थ वाले नाम) */
-  --bg-page: var(--color-grey-900);
-  --bg-card: var(--color-grey-800);
-  --bg-link: var(--color-grey-700);
-  --bg-link-hover: var(--color-green-accent);
-
-  --text-primary: var(--color-white);
-  --text-accent: var(--color-green-accent);
-  --text-link: var(--color-white);
-  --text-link-hover: var(--color-grey-900);
-
   /* =========================================
      2. TYPOGRAPHY (फ़ॉन्ट फ़ैमिली और साइज़)
      ========================================= */
   --font-sans:
-    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Outfit", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     sans-serif;
-
-  /* Fluid / Responsive Type Scale */
-  --fs-heading: clamp(1.375rem, 1.25rem + 0.5vw, 1.5rem); /* ~22px to 24px */
-  --fs-body: 0.875rem; /* 14px */
-  --fs-small: 0.75rem; /* 12px */
 
   --fw-regular: 400;
   --fw-medium: 600;
   --fw-bold: 700;
-
-  --lh-tight: 1.2;
-  --lh-normal: 1.5;
 
   /* =========================================
      3. 4x SPACING SCALE (4px गुणक स्पेसिंग)
@@ -58,30 +39,12 @@
   --space-6: 1.5rem; /* 24px (6x) */
   --space-8: 2rem; /* 32px (8x) */
   --space-10: 2.5rem; /* 40px (10x) */
-
-  /* Component-specific Spacing */
-  --card-padding: var(--space-6); /* मोबाइल पर 24px */
-  --card-gap: var(--space-6); /* कार्ड के मुख्य हिस्सों के बीच 24px */
-  --links-gap: var(--space-4); /* सोशल बटन के बीच 16px */
-  --link-padding-y: var(--space-3);
-  --link-padding-x: var(--space-4);
-
-  /* =========================================
-     4. BORDERS & RADIUS (कोने और बॉर्डर)
-     ========================================= */
-  --radius-sm: var(--space-2); /* 8px  — सोशल लिंक बटन */
-  --radius-md: var(--space-3); /* 12px — प्रोफ़ाइल कार्ड */
-  --radius-full: 9999px; /* अवतार (गोल फ़ोटो) */
-}
-
-/* Tablet और Desktop पर कार्ड पैडिंग बढ़ाना */
-@media (min-width: 768px) {
-  :root {
-    --card-padding: var(--space-10); /* 40px */
-  }
 }
 body {
-    background-color: var(--color-rose-50);
+    background-color: var(--color-stone-100);
+    font-family: var(--font-sans);
+    font-weight: var(--fw-regular);
+  
 }
 main {
     height: max(100% ,100vh);
@@ -90,13 +53,105 @@ main {
     flex-direction: column;
 }
 #food-card {
-    border: 1px solid black;
-    text-align: center;
+    
     background-color: var(--color-white);
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+
+}
+.card-content { 
+  padding: var(--space-3); 
+}
+h1 {
+  margin-top: var(--space-4);
+  font-family: "Young Serif", serif;
+  font-weight: var(--fw-regular);
 }
 #omelette-img {
     margin: 0 auto;
-    height: 200px;
-    width: auto;
+    height: auto;
+    width: 100%;
     display: block;
+  
+}
+p {
+  font-weight: var(--fw-regular);
+  margin-top: var(--space-4);
+}
+
+h2{
+  margin-top:  var(--space-4);
+  color: var(--color-rose-800);
+  font-family: "Young Serif", serif;
+  font-weight: var(--fw-regular);
+
+}
+#prep-time{
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  background-color: var(--color-rose-50);
+  border-radius: var(--space-3);
+
+}
+#prep-time h2{
+  color: var(--color-rose-800);
+  font-family: var(--font-sans);
+  font-weight: var(--fw-regular);
+}
+ul, ol {
+  padding: var(--space-6);
+}
+ol li {
+  padding-left: var(--space-3);
+
+}
+strong {
+  font-weight: var(--fw-medium);
+}
+ul li::marker, ol li::marker {
+  color: var(--color-rose-800);
+  font-weight: var(--fw-bold);
+}
+#ingredients {
+  margin-top: var(--space-4);
+
+}
+hr {
+  border: none;
+  height: 1px;
+  background-color: var(--color-stone-150);
+}
+
+table {
+  width: 100%;
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-4);
+  border-collapse: collapse;
+}
+td {
+  border-bottom: 1px solid var(--color-stone-150);
+  padding: var(--space-1);
+}
+td:last-child {
+  color: var(--color-brown-800);
+  font-weight: var(--fw-bold);
+}
+tr:last-child td {
+  border-bottom: none;
+}
+@media (min-width: 768px) {
+  #food-card {
+  max-width: 750px;
+  margin: var(--space-10);
+  border-radius: var(--space-3);
+  padding: var(--space-6);
+
+}
+  #omelette-img {
+    border-radius: var(--space-3);
+  }
+  .card-content {
+    padding: 0;
+  }
 }
